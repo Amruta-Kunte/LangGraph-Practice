@@ -1,0 +1,13 @@
+Your Conversation log:
+You: hi, how are you?
+AI: Hello! I'm just a computer program, so I don't have feelings, but I'm here and ready to help you. How can I assist you today?
+
+You: can you tell me a joke?
+AI: Of course! Why don't scientists trust atoms?
+
+Because they make up everything!
+
+You: what is your nam?
+AI: I don't have a personal name, but you can call me Assistant. I'm here to help you with any questions or information you need!
+
+End of Converstion
